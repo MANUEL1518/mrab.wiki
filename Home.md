@@ -11,6 +11,8 @@ You can easily copy files to an individual folder that will be located where the
 * Copying of a specific type of files (images, text, documents, etc.).
 * Copying files remotely working as an intermediary.
 
+***
+
 ## Español
 **MRAB** es un pequeño programa por lotes el cual funciona como una herramienta de copiado masivo de archivos por medio de la identificación de sus extensiones **(.png/.docx/.info/.exe/.pdf)**, brinda una serie de opciones para poder usarlo de forma intuitiva.
 
@@ -22,8 +24,10 @@ Se pueden copiar archivos de forma sencilla en una carpeta individual que se enc
 * Copiado de un tipo de archivos en especifico (imágenes, texto, documentos, etc).
 * Copiado de archivos de forma remota funcionando como intermediario.
 
+***
+
 ## Download URL / Descarga
 [Download mrab.bat](https://download1518.mediafire.com/51a476m7cybg/gi68tazzlbsc4ne/mrab.bat)
 
 ## Source Code / Código Fuente
-[View Code of mrab.bat](https://github.com/MANUEL1518/mrab.git)
+[View Code of mrab.bat](https://github.com/MANUEL1518/mrab/blob/master/mrab.bat)
